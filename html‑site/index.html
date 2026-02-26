@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShopEasy — High-Resolution Store</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Header -->
+<header class="site-header">
+  <div class="container header-grid">
+    <div class="brand">
+      <svg class="brand-logo" viewBox="0 0 100 100" width="48" height="48">
+        <rect rx="14" width="100" height="100" fill="#FF9900"></rect>
+        <text x="50" y="60" font-size="48" text-anchor="middle" fill="#111" font-family="Inter, system-ui">SE</text>
+      </svg>
+      <div class="brand-text">
+        <div class="brand-name">ShopEasy</div>
+        <div class="brand-tag">High-Res Store</div>
+      </div>
+    </div>
+    <div class="search-wrap">
+      <input type="search" id="search" class="search" placeholder="Search products...">
+      <button id="search-clear" class="search-clear">✕</button>
+    </div>
+    <div class="header-actions">
+      <button id="account" class="icon-btn">Account</button>
+      <button id="cart-button" class="icon-btn">Cart <span id="cart-count">0</span></button>
+    </div>
+  </div>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-left">
+      <h1>Shop the Best — High-Resolution Products</h1>
+      <p class="lead">Crisp images, modern design, and retina-ready UI for a premium shopping experience.</p>
+      <div class="hero-cta">
+        <button id="shop-now" class="btn primary">Shop Now</button>
+        <button id="view-deals" class="btn ghost">Today's Deals</button>
+      </div>
+    </div>
+    <div class="hero-media">
+      <img src="https://wallpapers.com/images/hd/e-commerce-1920-x-1080-wallpaper-tb4uqckgoo0883zw.jpg" alt="Hero Product" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- Main -->
+<main class="container main-grid">
+  <!-- Sidebar -->
+  <aside class="left-col">
+    <div class="panel categories">
+      <h3>Categories</h3>
+      <ul id="category-list">
+        <li data-cat="all" class="active">All</li>
+        <li data-cat="electronics">Electronics</li>
+        <li data-cat="fashion">Fashion</li>
+        <li data-cat="home">Home</li>
+        <li data-cat="toys">Toys</li>
+        <li data-cat="sports">Sports</li>
+      </ul>
+    </div>
+    <div class="panel filters">
+      <h3>Price Filter</h3>
+      <select id="price-filter">
+        <option value="any">Any</option>
+        <option value="0-500">₹0–₹500</option>
+        <option value="500-2000">₹500–₹2,000</option>
+        <option value="2000-10000">₹2,000–₹10,000</option>
+        <option value="10000-100000">₹10,000+</option>
+      </select>
+    </div>
+  </aside>
+
+  <!-- Product Grid -->
+  <section class="content-col">
+    <div class="toolbar">
+      <div class="result-info"><span id="result-count">0</span> products</div>
+      <div class="sort">
+        <label>Sort:
+          <select id="sort">
+            <option value="relevance">Relevance</option>
+            <option value="price-asc">Price: Low → High</option>
+            <option value="price-desc">Price: High → Low</option>
+          </select>
+        </label>
+      </div>
+    </div>
+    <div id="product-grid" class="product-grid"></div>
+  </section>
+</main>
+
+<!-- Cart Modal -->
+<div id="cart-modal" class="modal" aria-hidden="true">
+  <div class="modal-panel">
+    <header class="modal-header">
+      <h2>Your Cart</h2>
+      <button id="close-cart" class="icon-btn">✕</button>
+    </header>
+    <div class="modal-body">
+      <ul id="cart-items" class="cart-items"></ul>
+    </div>
+    <footer class="modal-footer">
+      <div class="cart-summary">Total: ₹<span id="cart-total">0</span></div>
+      <div class="modal-actions">
+        <button id="checkout" class="btn primary">Checkout</button>
+      </div>
+    </footer>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>© 2025 ShopEasy</div>
+    <div class="muted">Images by Picsum (placeholder)</div>
+  </div>
+</footer>
+
+<script src="javascript/basics.js" defer></script>
+</body>
+</html>
